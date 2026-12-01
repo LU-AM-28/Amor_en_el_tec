@@ -96,9 +96,16 @@ Durante el desarrollo se utilizaron diferentes elementos de programación para a
 - **Inteligencia artificial:** apoyo durante el proceso de programación.
 
 ---
+## 📚 Game Design Document (GDD)
 
 <p align="center">
+  <a href="https://titanium-hoodie-c5a.notion.site/GDD-7ebcbed15a618205ad03014b20771993">
+    💗 **Consultar el GDD de Romance en el Tec**
+  </a>
+</p>
+
+---
+<p align="center">
   ♡ Gracias por jugar ♡
-  
-  <i>Una nueva historia, nuevas amistades y quizá algo más...</i>
+ 
 </p>

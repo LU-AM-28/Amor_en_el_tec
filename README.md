@@ -1,8 +1,8 @@
-Integrantes del equipo:
-Maria Fernanda Roano Roque
-Leelou Briseida Seseña Romano
-Yael Antonio Villanueva Fernandez 
-Luz Ximena De La Merced Suárez
+- Integrantes del equipo:
+- Maria Fernanda Roano Roque
+- Leelou Briseida Seseña Romano
+- Yael Antonio Villanueva Fernandez 
+- Luz Ximena De La Merced Suárez
 
 Que hicieron:
 Maria Fernanda Roano Roque / Dibujo de personajes y historia
